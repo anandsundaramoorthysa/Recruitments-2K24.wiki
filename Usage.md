@@ -1,0 +1,3 @@
+- Open `index.html` in a web browser.
+- Navigate through the different sections using the provided navigation bar.
+- Use the forms to add new job postings and manage applications.
