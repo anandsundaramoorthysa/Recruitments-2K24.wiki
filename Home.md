@@ -4,5 +4,3 @@ Recruitments-2K24 is an open-source web-based project developed by [Anand Sundar
 
 For more details, visit the live demo: [Recruitments-2K24 Live](https://recruitments-2k24.vercel.app/).
 
----
-
