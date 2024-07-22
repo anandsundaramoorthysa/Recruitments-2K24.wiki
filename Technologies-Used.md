@@ -1,0 +1,4 @@
+- **HTML:** For structuring the web pages.
+- **CSS:** For styling the web pages.
+- **Bootstrap:** For responsive design and pre-built components.
+- **JavaScript:** For interactive elements and functionality.
