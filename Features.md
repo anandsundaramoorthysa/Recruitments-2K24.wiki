@@ -1,0 +1,4 @@
+- **Job Listings:** Easily add, edit, and delete job postings.
+- **Application Management:** View and manage applications from potential candidates.
+- **Responsive Design:** Optimized for various devices using Bootstrap.
+- **User-Friendly Interface:** Intuitive design for easy navigation and usage.
